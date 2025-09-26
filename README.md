@@ -70,5 +70,6 @@ GitFinder is an iOS app built with **SwiftUI + MVVM** that lets you:
    ```bash
    git clone https://github.com/your-username/GitFinder.git
 Open GitFinder.xcodeproj in Xcode
+
 Build & run on Simulator or Device
 
